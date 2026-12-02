@@ -11,6 +11,14 @@ My research combines machine learning, sequential decision-making, and clinical 
 <table style="border-collapse: collapse; border: none; table-layout: fixed ; width: 100%;">
 <tr style="border: none;">
   <td style="text-align: center; border: none">
+      <img style="width:600px" src="../files/rl_nursing_home_allocation.gif" alt="NeSy-RL agent allocating patients to nursing home care">
+  </td>
+  <td style="border: none">
+  <b>Neuro-Symbolic Reinforcement Learning (NeSy-RL):</b> Through my independent research initiative, NeSy-RL, I integrate explicit domain rules and structured knowledge into reinforcement learning, shifting the paradigm from static optimization to adaptive decision support under evolving priorities. I apply these frameworks to high-stakes domains, including healthcare, queuing, and energy systems. I am currently evaluating NeSy-RL on the optimal allocation of patients in need to nursing home care, balancing the trade-offs between waiting time, individual patient preferences, and levels of flexibility. In addition, we are extending our neuro-symbolic techniques to maintain power grid stability and optimal performance under fluctuating renewable energy generation and changing demand.
+  </td>
+</tr>
+<tr style="border: none;">
+  <td style="text-align: center; border: none">
       <img style="width:400px" src="../images/cooperative_Imitatoin_Learning.png">
   </td>
   <td style="border: none">
