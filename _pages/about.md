@@ -10,11 +10,12 @@ redirect_from:
 
   <div style="flex:1;">
     <h1 style="margin-top:0">Syed Ihtesham Shah</h1>
-    <p style="margin:0.25rem 0 1rem 0; color:#666;">My research focuses on developing stochastic and multi-objective optimization methods for sequential decision-making under uncertainty, with the aim of generating interpretable and risk-aware policies for applications in healthcare, energy, and queuing systems.</p>
+    <p style="margin:0.25rem 0 1rem 0; color:#666;">My research focuses on developing Reinforcment Learning methods for stochastic and multi-objective optimization under uncertainty, with the aim of generating interpretable and risk-aware policies for applications in healthcare, energy, and queuing systems.</p>
 
+    <h3 style="margin:1rem 0 0.5rem 0;">Experience</h3>
     <ul style="list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:0.5rem;">
       <li><strong>Postdoc</strong>, <a href="https://vu.nl/en/about-vu/more-about/artificial-intelligence-computer-science">Vrije Universiteit Amsterdam</a> (2023–present)</li>
-      <li><strong>Faculty</strong>, <a href="https://lr.cs.vu.nl">Learning and Reasoning Group</a></li>
+      <li><strong>Faculty</strong>, <a href="https://vu.nl/en/about-vu/faculties/faculty-of-science">Science</a></li>
       <li><strong>Researcher</strong>, <a href="https://www.icar.cnr.it/">Institute for HPC, CNR, Italy</a> (2022–2023)</li>
       <li><strong>Visiting Researcher</strong>, <a href="https://www.tue.nl/en/">Eindhoven University of Technology (TU/e)</a> (2021–2022)</li>
       <li><strong>Junior Lecturer</strong>, <a href="https://www.numl.edu.pk/">NUML University</a> (2015–2019)</li>
@@ -22,6 +23,8 @@ redirect_from:
   </div>
 
   <div style="flex:1;">
+    <hr style="margin:1.5rem 0 1rem 0; border:0; border-top:1px solid #ddd;">
+    <h3 style="margin:0 0 0.5rem 0;">Education</h3>
     <ul style="padding-left:0; margin:0.8rem; display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:0.5rem;">
       <li><strong>PhD</strong>, <a href="https://www.uniparthenope.it/">University of Naples</a> (2019–2023)</li>
       <li><strong>MSc</strong>, <a href="https://www.iiu.edu.pk/">IIU Islamabad</a> (2016–2018)</li>
@@ -35,6 +38,9 @@ redirect_from:
   <div>
   <h2>News</h2>
   <ul style="display:grid; gap:0.5rem; padding-left:1rem;">
+    <li>November 2026: I am accepting Master's students for research projects. If you are interested, feel free to get in touch.</li>
+    <li>October 2026: I gave an invited talk at the Analytics and Optimization (A&amp;O) seminar at VU Amsterdam.</li>
+    <li>September 2026: I joined the Analytics and Optimization (A&amp;O) group at VU Amsterdam as a researcher.</li>
   <li> July 2026: Our paper "<em>Addressing Incomplete Data in Survival and Quality of Life Prediction: A Pancreatic Cancer Case Study</em>"
   won the <strong style="color:#d32f2f;">Best Paper Award</strong> at <a href="https://aime26.aimedicine.info/">AIME 2026</a>. </li>
      <li>June 2026:  I will be presenting our recent work on "Addressing Incomplete Data in Survival and Quality of Life Prediction: a Pancreatic Cancer Case Study" at <a href="https://www.personalisedcareinoncology.nl/)">PersOn consortium meeting</a> in Utrecht, Netherlands .</li>
