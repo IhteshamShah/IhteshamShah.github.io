@@ -12,7 +12,7 @@ redirect_from:
     <h1 style="margin-top:0">Syed Ihtesham Shah</h1>
     <p style="margin:0.25rem 0 1rem 0; color:#666;">My research focuses on developing Reinforcment Learning methods for stochastic and multi-objective optimization under uncertainty, with the aim of generating interpretable and risk-aware policies for applications in healthcare, energy, and queuing systems.</p>
 
-    <h3 style="margin:1rem 0 0.5rem 0;">Experience</h3>
+    <p style="margin:0 0 1rem 0;"><a href="https://ihteshamshah.github.io/research/">Areas:</a> Interpretable AI, Responsible AI, Inverse Reinforcement Learning, XAI, Multimodal Learning</p>
     <ul style="list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:0.5rem;">
       <li><strong>Postdoc</strong>, <a href="https://vu.nl/en/about-vu/more-about/artificial-intelligence-computer-science">Vrije Universiteit Amsterdam</a> (2023–present)</li>
       <li><strong>Faculty</strong>, <a href="https://vu.nl/en/about-vu/faculties/faculty-of-science">Science</a></li>
@@ -24,19 +24,16 @@ redirect_from:
 
   <div style="flex:1;">
     <hr style="margin:1.5rem 0 1rem 0; border:0; border-top:1px solid #ddd;">
-    <h3 style="margin:0 0 0.5rem 0;">Education</h3>
     <ul style="padding-left:0; margin:0.8rem; display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:0.5rem;">
       <li><strong>PhD</strong>, <a href="https://www.uniparthenope.it/">University of Naples</a> (2019–2023)</li>
       <li><strong>MSc</strong>, <a href="https://www.iiu.edu.pk/">IIU Islamabad</a> (2016–2018)</li>
       <li><strong>BSc</strong>, <a href="https://www.numl.edu.pk/">NUML University</a> (2010–2014)</li>
     </ul>
 
-    <p style="margin-top:1rem;"><a href="https://ihteshamshah.github.io/research/">Areas:</a> Interpretable AI, Responsible AI, Inverse Reinforcement Learning, XAI, Multimodal Learning</p>
-
   </div>
 
   <div>
-  <h2>News</h2>
+  <h2 style="color:#8B4513;">News</h2>
   <ul style="display:grid; gap:0.5rem; padding-left:1rem;">
     <li>November 2026: I am accepting Master's students for research projects. If you are interested, feel free to get in touch.</li>
     <li>October 2026: I gave an invited talk at the Analytics and Optimization (A&amp;O) seminar at VU Amsterdam.</li>
