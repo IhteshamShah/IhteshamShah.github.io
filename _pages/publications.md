@@ -7,19 +7,27 @@ author_profile: true
 
   *See also: <u><a href="https://scholar.google.com/citations?hl=en&user=5CUEp38AAAAJ&view_op=list_works&sortby=pubdate">Google Scholar</a></u>*
 
--  Lisowska, A., den Hengst, F., **Shah, S.I.H.**, ten Teije, A., Bohoudi, O., Vissers, P., Ali, M., Leeuwenburgh, L., Stommel, M., Lamoré, A. and Verpalen, I., 2027. Addressing Incomplete Data in Survival and Quality of Life Prediction: A Pancreatic Cancer Case Study. In Lecture Notes in Computer Science. **Best Paper Award**
+-  Lisowska, A., den Hengst, F., **Shah, S.I.H.**, ten Teije, A., Bohoudi, O., Vissers, P., Ali, M., Leeuwenburgh, L., Stommel, M., Lamoré, A. and Verpalen, I. (2026). Addressing Incomplete Data in Survival and Quality of Life Prediction: A Pancreatic Cancer Case Study. Artificial Intelligence in Medicine: 24th International Conference, AIME 2026, Lecture Notes in Computer Science. **Best Paper Award**
+
+-  **S. I. H. Shah**, den Hengst, F., Lisowska, A., & ten Teije, A. (2026).
+Multi-Objective Constraint Inference Using Inverse Reinforcement Learning.
+arXiv preprint (arXiv:2605.06951).
 
 -  **S. I. H. Shah**, ten Teije, A., & Volders, J. (2025).
 Can We Trust Explanation? Evaluation of Model-Agnostic Explanation Techniques on Highly Imbalanced, Multiclass–Multioutput Classification Problems.
 BIOSTEC 2025 (Vol. 2, pp. 530–539).
 
+-  **S. I. H. Shah**, & ten Teije, A. (2025).
+Interpreting Model-Agnostic Black-Box Explanation Techniques.
+International Joint Conference on Biomedical Engineering Systems and Technologies (BIOSTEC 2025).
+
 -  den Hengst, F., Blin, I., Mohammadi, M., **S. I. H. Shah**, & Younesian, T. (2025).
 Hierarchical Conformal Classification.
 arXiv preprint (arXiv:2508.13288).
 
--  **S. I. H. Shah**, ten Teije, A., et al.
+-  **S. I. H. Shah**, & ten Teije, A. (2025).
 Can We Trust Explanation? Evaluation of Model-Agnostic Explanation Techniques.
-BNAIC (Benelux Conference on Artificial Intelligence).
+The 37th Benelux Conference on Artificial Intelligence (BNAIC/BeNeLearn 2025).
 
 -  **S. I. H. Shah**, De Pietro, G., Paragliola, G., & Coronato, A. (2023).
 Projection-Based Inverse Reinforcement Learning for the Analysis of Dynamic Treatment Regimes.
