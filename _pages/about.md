@@ -10,12 +10,12 @@ redirect_from:
 
   <div style="flex:1;">
     <h1 style="margin-top:0">Syed Ihtesham Shah</h1>
-    <p style="margin:0.25rem 0 1rem 0; color:#666;">My research focuses on developing Reinforcment Learning methods for stochastic and multi-objective optimization under uncertainty, with the aim of generating interpretable and risk-aware policies for applications in healthcare, energy, and queuing systems.</p>
+    <p style="margin:0.25rem 0 1rem 0; color:#666;">My research focuses on developing Reinforcement Learning methods for stochastic and multi-objective optimization under uncertainty, with the aim of generating interpretable and risk-aware policies for applications in healthcare, energy, and queuing systems.</p>
 
-    <p style="margin:0 0 1rem 0;"><a href="https://ihteshamshah.github.io/research/">Areas:</a> Interpretable AI, Responsible AI, Inverse Reinforcement Learning, XAI, Multimodal Learning</p>
+    <p style="margin:0 0 1rem 0;"><a href="https://ihteshamshah.github.io/research/">Areas:</a> Reinforcement Learning (RL), Neuro-Symbolic RL (NeSy-RL), RL from Human Feedback (RLHF), Interpretable &amp; Responsible AI, Stochastic Optimization</p>
+    <hr style="margin:0 0 1rem 0; border:0; border-top:1px solid #ddd;">
     <ul style="list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:0.5rem;">
       <li><strong>Postdoc</strong>, <a href="https://vu.nl/en/about-vu/more-about/artificial-intelligence-computer-science">Vrije Universiteit Amsterdam</a> (2023–present)</li>
-      <li><strong>Faculty</strong>, <a href="https://vu.nl/en/about-vu/faculties/faculty-of-science">Science</a></li>
       <li><strong>Researcher</strong>, <a href="https://www.icar.cnr.it/">Institute for HPC, CNR, Italy</a> (2022–2023)</li>
       <li><strong>Visiting Researcher</strong>, <a href="https://www.tue.nl/en/">Eindhoven University of Technology (TU/e)</a> (2021–2022)</li>
       <li><strong>Junior Lecturer</strong>, <a href="https://www.numl.edu.pk/">NUML University</a> (2015–2019)</li>
