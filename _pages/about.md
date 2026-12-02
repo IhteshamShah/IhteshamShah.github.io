@@ -10,7 +10,7 @@ redirect_from:
 
   <div style="flex:1;">
     <h1 style="margin-top:0">Syed Ihtesham Shah</h1>
-    <p style="margin:0.25rem 0 1rem 0; color:#666;">Postdoc at Vrije Universiteit Amsterdam. Inverse Reinforcement Learning (IRL), Neuro-Symbolic RL (NeSy-RL), Interpretable & Responsible AI, Multimodal Learning.</p>
+    <p style="margin:0.25rem 0 1rem 0; color:#666;">My research focuses on developing stochastic and multi-objective optimization methods for sequential decision-making under uncertainty, with the aim of generating interpretable and risk-aware policies for applications in healthcare, energy, and queuing systems.</p>
 
     <ul style="list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:0.5rem;">
       <li><strong>Postdoc</strong>, <a href="https://vu.nl/en/about-vu/more-about/artificial-intelligence-computer-science">Vrije Universiteit Amsterdam</a> (2023–present)</li>
